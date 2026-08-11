@@ -1,0 +1,4 @@
+commands:
+  setup: "pip install -r requirements.txt && python scripts/download_data.py"
+  train: "python -m src.train"
+  evaluate: "python evaluate.py"
